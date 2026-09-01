@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "endurance-coach": {
+      "source": "shiv19/endurance-coach-skill",
+      "sourceType": "github",
+      "skillPath": "endurance-coach-skill/SKILL.md",
+      "computedHash": "5b021ab11eeb034b112e636262e884bd2d70e9207a9ffad7d2ebbd43bffa4988"
+    }
+  }
+}
